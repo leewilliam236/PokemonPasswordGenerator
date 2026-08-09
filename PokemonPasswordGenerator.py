@@ -1,6 +1,13 @@
+'''
+The Pokemon Password Generator
+By: William Lee (aka @leewilliam236)
+'''
+
 from pdb import main
 from bs4 import BeautifulSoup
-import pandas as pd, requests, random, string
+from random import randint
+import pandas as pd, requests
+from string import punctuation
 
 def request2scrape():
     r = requests.get("https://bulbapedia.bulbagarden.net/wiki/List_of_Pokémon_by_National_Pokédex_number")
@@ -16,6 +23,7 @@ def request2scrape():
         file.close()
         itsGeneratingTime(soup)
 
+# The password generation function. Guess which character would say something like this! (Hint: It's a one of the main protagonists of the TV series!)
 def itsGeneratingTime(theHTMLwebpage):  
     done = False
     listOfPasswords = []
@@ -51,12 +59,12 @@ def itsGeneratingTime(theHTMLwebpage):
         pokedex.index += 1  # Start index at 1 instead of 0
 
         # Generates a random password using a random Pokémon name and a random National Pokédex number.
-        password = pokedex["Pokémon"][random.randint(1, len(pokedex))] + str(random.randint(1, len(pokedex)))
-        symbols = string.punctuation
+        password = pokedex["Pokémon"][randint(1, len(pokedex))] + str(randint(1, len(pokedex)))
+        symbols = punctuation
 
         # If the password is not long enough, it will add random symbols to the end of the password until it is long enough.
         while len(password) < num_chars:
-            password += symbols[random.randint(0, len(symbols) - 1)]
+            password += symbols[randint(0, len(symbols) - 1)]
 
         # Print the password to the application, and add it to the list of passwords.    
         print(password)
