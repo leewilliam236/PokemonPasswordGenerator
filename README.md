@@ -9,7 +9,7 @@ Are you tired of remembering passwords in your head? Are you a fan of the Pokém
 # How to use this
 
 1. Download the `.exe` file to your computer or laptop! (Mobile version is unavailable).
-2. Open the file. It may take a few to several seconds to load, but you should get something like this: ![Start page](img/2026-08-08%2000_47_57-Greenshot.png)<br>a. Make sure you turn off your VPN. Otherwise you may get the following error message: **Access Denied**.
+2. Open the file. It may take a few to several seconds to load, but you should get something like this: ![Start page](img/2026-08-08%2000_47_57-Greenshot.png)<br>a. Make sure you have an internet connection and to turn off your VPN. Otherwise you may get the following error message: ![Access Denied](img/2026-08-09%2012_36_42-.png)
 
 3. If successful, press any key to continue.
 4. Enter the minimum amount of characters required in your password.
@@ -20,14 +20,13 @@ Are you tired of remembering passwords in your head? Are you a fan of the Pokém
 # Dependencies / Packages
 
 # External
-- pandas v.3.0.5
-- bs4 v.0.0.2
-- requests v.2.34.2
-- pyinstaller v.6.21.0
+- [pandas](https://pandas.pydata.org/) v.3.0.5
+- [bs4](https://beautiful-soup-4.readthedocs.io/en/latest/) v.0.0.2
+- [requests](https://requests.readthedocs.io/en/latest/) v.2.34.2
+- [pyinstaller](https://pyinstaller.org/en/stable/) v.6.21.0
 
 # Built-in
-- string
-- random
-- (other packages listed by the original author)
+- [string](https://docs.python.org/3/library/string.html)
+- [random](https://docs.python.org/3/library/random.html)
 
 ---
